@@ -4,10 +4,25 @@ public class Main {
     public static void main(String[] args) {
         Random random = new Random();
 
-        int number = random.nextInt(10);
-        int number1 = random.nextInt(10);
-        int number2 = random.nextInt(10);
-        int number3 = random.nextInt(10);
+
+
+        int number = random.nextInt(9) + 1;
+
+        int number1;
+        do {
+            number1 = random.nextInt(9) + 1;
+        } while (number1 == number);
+
+        int number2;
+        do {
+            number2 = random.nextInt(9) + 1;
+        } while (number2 == number || number2 == number1);
+
+        int number3;
+        do {
+            number3 = random.nextInt(9) + 1;
+        } while (number3 == number || number3 == number1 || number3 == number2);
+
 
         System.out.println(number);
         System.out.println(number1);
@@ -18,8 +33,22 @@ public class Main {
         int gnumber1= 0;
         int gnumber2= 0;
         int gnumber3 = 0;
+        int tries = 0;
+        boolean fail = false;
 
         while(gnumber != number || gnumber1 != number1 || gnumber2 != number2 || gnumber3 != number3 ){
+
+
+
+            tries++;
+            if (tries >= 10){
+
+                fail = true;
+                break;
+
+            }
+
+            System.out.println("tries: " + tries);
             do{
             gnumber = Integer.parseInt(IO.readln("guess a number from 1-9: ").trim());
             if (gnumber >= 10){
@@ -50,7 +79,7 @@ public class Main {
             // first number
             if (number == gnumber) {
                 IO.print("✓");
-            } else if (number == gnumber1 || number == gnumber2 || number == gnumber3) {
+            } else if (gnumber == number1 || gnumber == number2 || gnumber == number3) {
                 IO.print("✇");
             } else {
                 IO.print("x");
@@ -59,7 +88,7 @@ public class Main {
             // second number
             if (number1 == gnumber1) {
                 IO.print("✓");
-            } else if (number1 == gnumber || number1 == gnumber2 || number1 == gnumber3) {
+            } else if (gnumber1 == number || gnumber1 == number2 || gnumber1 == number3) {
                 IO.print("✇");
             } else {
                 IO.print("x");
@@ -68,7 +97,7 @@ public class Main {
             // third number
             if (number2 == gnumber2) {
                 IO.print("✓");
-            } else if (number2 == gnumber || number2 == gnumber1 || number2 == gnumber3) {
+            } else if (gnumber2 == number || gnumber2 == number1 || gnumber2 == number3) {
                 IO.print("✇");
             } else {
                 IO.print("x");
@@ -77,16 +106,21 @@ public class Main {
             // fourth number
             if (number3 == gnumber3) {
                 IO.print("✓");
-            } else if (number3 == gnumber || number3 == gnumber1 || number3 == gnumber2) {
+            } else if (gnumber3 == number || gnumber3 == number1 || gnumber3 == number2) {
                 IO.print("✇");
             } else {
                 IO.print("x");
             }
 
             IO.println("");
-        }
 
-        IO.println("congratulations, you found it");
+
+        }
+        if (fail != true){
+            IO.println("congratulations, you found it");
+        }else {
+            System.out.println("im sorry but you had to many tries. you are alowed to have just 10. good luck next time");
+        }
 
     }
 }
