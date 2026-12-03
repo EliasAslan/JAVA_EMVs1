@@ -1,6 +1,9 @@
-import java.util.Scanner;
 import java.util.Random;
+import java.util.Scanner;
+
 public class Main {
+    private static Object system;
+
     public static void main(String[] args) {
 
         //--------------------------------------------------------------------------------------------------------------
@@ -65,7 +68,7 @@ public class Main {
 
 
         while(numbersToRead >=0){
-            int userNumber = Integer.parseInt(IO.readln("ok please input an integer. (0 to exist, " + numbersToRead + " numbers remaining"));
+            int userNumber = Integer.parseInt(IO.readln("ok please input an integer. (0 to exist, " + numbersToRead + " numbers remaining): "));
             if (userNumber == 0){
                 break;
             }
@@ -113,7 +116,7 @@ public class Main {
         while (true) {
 
             String feeling = IO.readln(
-                    "What is currently making your life difficult (type exit to quit)?");
+                    "What is currently making your life difficult (type exit to quit)? ");
 
             if (feeling.equalsIgnoreCase("exit")) {
                 break;
@@ -161,6 +164,26 @@ public class Main {
         //      0
         //      Program ended. You entered 3 numbers. Sum of squares: 29
 
+        int powernumber = 0;
+        int powertracker = 0;
+        int tracker = 0;
+        do {
+            powernumber = Integer.parseInt(IO.readln("enter a number (0 to quit): "));
+            if (powernumber > 0){
+                IO.println(powernumber);
+                powernumber = powernumber * powernumber;
+                IO.println(powernumber);
+                powertracker = powertracker + powernumber;
+                tracker++;
+            }else if(powernumber <0 ){
+                IO.println("number unsuitable, use a postive number");
+
+            }else{
+                break;
+            }
+        }while (true);
+        IO.println("you entered " + tracker + " numbers. sum of squares: " + powertracker);
+
 
         //--------------------------------------------------------------------------------------------------------------
         System.out.println("Exercise 04");
@@ -190,6 +213,25 @@ public class Main {
         //      The sum of the 2 negative numbers is: -20
         //      The total sum is positive: 42
 
+        int counterP = 0;
+        int counterN = 0;
+        while (true) {
+            int numberPN = Integer.parseInt(IO.readln("type a number (0 = exit): "));
+            if (numberPN < 0) {
+                IO.println(numberPN);
+                counterN++;
+            } else if (numberPN > 0) {
+                IO.println(numberPN);
+                counterP++;
+
+            } else {
+                IO.println("exit");
+                break;
+            }
+        }
+        IO.println("you entered " + counterN + " negativ numbers.");
+        IO.println("you entered " + counterP + " positiv numbers.");
+
 
         //--------------------------------------------------------------------------------------------------------------
         System.out.println("Exercise 05");
@@ -208,9 +250,23 @@ public class Main {
             System.out.println("Number: " + countingNumber);
             countingNumber++;
         }
-
+        because as soon as it reaches 5 it is always continuesly repeating the number 5.
 
         */
+        int countingNumber = 0;
+
+        while(countingNumber <= 10) {
+            if(countingNumber != 5) {
+
+                System.out.println("Number: " + countingNumber);
+                countingNumber++;
+            }else{
+                System.out.println("Skipping number 5...");
+                countingNumber++;
+                continue;
+            }
+
+        }
 
         //--------------------------------------------------------------------------------------------------------------
         System.out.println("Exercise 06");
@@ -220,6 +276,38 @@ public class Main {
         //      - Stop the loop if the square exceeds 200 (use break for this)
         //      Use a for loop, and make sure to use both continue and break statements.
         //      Calculate and print the sum of all odd squares (should be 365)
+/*
+        int numberSquare = 1;
+        int printN = 0;
+        while(numberSquare <= 20){
+            if(printN > 200){
+                break;
+
+            } else if (numberSquare % 3 != 0) {
+                printN = numberSquare * numberSquare;
+                IO.println(printN);
+                numberSquare++;
+            }else {
+                numberSquare++;
+                continue;
+            }
+        }
+*/
+        int printN = 0;
+
+        for (int numberSquare = 1; numberSquare <= 20; numberSquare++) {
+            if (printN > 200) {
+                break;
+            }
+
+            if (numberSquare % 3 == 0) {
+                continue;
+            }
+
+            printN = numberSquare * numberSquare;
+            IO.println(printN);
+        }
+
 
 
         //--------------------------------------------------------------------------------------------------------------
@@ -230,15 +318,34 @@ public class Main {
         //      Print the amount of prime numbers and the prime numbers.
         //      Also print the amount of non-prime numbers.
 
-        System.out.print("Prime numbers from 100 to 200: ");
+        System.out.println("Prime numbers from 100 to 200:");
+
         int primesCounter = 0;
         int nonPrimesCounter = 0;
 
-        // Your solution here
+        for (int primeNumber = 100; primeNumber <= 200; primeNumber++) {
 
-        System.out.println("\nTotal numbers: " + (primesCounter + nonPrimesCounter) + ".");
-        System.out.println("Number of non-prime numbers: " + nonPrimesCounter);
+            boolean isPrime = true;
+
+            for (int divisor = 2; divisor < primeNumber; divisor++) {
+
+                if (primeNumber % divisor == 0) {
+                    isPrime = false;
+                    nonPrimesCounter++;
+                    break;
+                }
+            }
+
+            if (!isPrime) {
+                continue;
+            }
+
+            IO.println(primeNumber);
+            primesCounter++;
+        }
+
         System.out.println("Number of prime numbers: " + primesCounter);
+        System.out.println("Number of non-prime numbers: " + nonPrimesCounter);
 
 
         //--------------------------------------------------------------------------------------------------------------

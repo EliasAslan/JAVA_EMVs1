@@ -8,6 +8,7 @@ public class Main {
         int number1 = random.nextInt(10);
         int number2 = random.nextInt(10);
         int number3 = random.nextInt(10);
+
         System.out.println(number);
         System.out.println(number1);
         System.out.println(number2);
@@ -84,6 +85,8 @@ public class Main {
 
             IO.println("");
         }
+
+        IO.println("congratulations, you found it");
 
     }
 }
