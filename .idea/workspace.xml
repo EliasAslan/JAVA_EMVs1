@@ -5,10 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bd0e3f83-b417-460e-a0d5-8ed4f086e517" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/15_A_TemperatureSimple/untitled/15_temperatur.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/15_A_TemperatureSimple/untitled/src/temperatur.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/16_A_Hobby_class-exersice/16_A_Hobby_class-exersice.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/16_A_Hobby_class-exersice/src/hobby.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/15_A_TemperatureSimple/untitled/src/newPackage/temperaturAccesModifier.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/17_A_accesmodifier/17_A_accesmodifier.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/17_A_accesmodifier/src/acces.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
@@ -30,79 +29,79 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "EliasAslan"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;EliasAslan&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/EliasAslan/JAVA_EMVs1.git",
-    "accountId": "d1b2b6f4-e6c0-48fe-b181-8b3d2d6dbc65"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/EliasAslan/JAVA_EMVs1.git&quot;,
+    &quot;accountId&quot;: &quot;d1b2b6f4-e6c0-48fe-b181-8b3d2d6dbc65&quot;
   }
-}]]></component>
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000183991672926" />
-      <entry key="MS500" value="1.1139206058900515" />
-      <entry key="S2" value="1.9104409050852547" />
-      <entry key="S5" value="3.101830693686593" />
-      <entry key="S10" value="4.108148577892929" />
-      <entry key="S30" value="5.50712399326039" />
-      <entry key="S60" value="6.5483364176045455" />
-      <entry key="M2" value="8.276387336321275" />
-      <entry key="M5" value="15.563705147727559" />
-      <entry key="M10" value="30.77227444531602" />
-      <entry key="M15" value="46.74831702455445" />
-      <entry key="M30" value="91.43870289158839" />
-      <entry key="H1" value="171.03462668541897" />
-      <entry key="H2" value="305.30166030230123" />
-      <entry key="H4" value="467.2116279058644" />
-      <entry key="D1" value="725.6721403998419" />
-      <entry key="W1" value="788.7843749244115" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000000005394" />
+      <entry key="S2" value="1.0025630764374962" />
+      <entry key="S5" value="1.1437928893630895" />
+      <entry key="S10" value="1.6274600551721239" />
+      <entry key="S30" value="3.1870167937576177" />
+      <entry key="S60" value="4.365616816024078" />
+      <entry key="M2" value="6.23766793098655" />
+      <entry key="M5" value="14.212092763116434" />
+      <entry key="M10" value="28.59932655003569" />
+      <entry key="M15" value="42.415031161262085" />
+      <entry key="M30" value="85.12294493935904" />
+      <entry key="H1" value="169.94974300788186" />
+      <entry key="H2" value="318.2523589654167" />
+      <entry key="H4" value="510.53626712311126" />
+      <entry key="D1" value="847.9365029564123" />
+      <entry key="W1" value="935.2912415394002" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.2166479152675693E-104" />
-      <entry key="S2" value="1.8981291204371432E-26" />
-      <entry key="S5" value="7.739624097850892E-11" />
-      <entry key="S10" value="1.2425953407112851E-5" />
-      <entry key="S30" value="0.03690714117028526" />
-      <entry key="S60" value="0.28805316665475006" />
-      <entry key="M2" value="0.9475342852789114" />
-      <entry key="M5" value="3.0134245200506813" />
-      <entry key="M10" value="7.178881182935339" />
-      <entry key="M15" value="11.586678302388002" />
-      <entry key="M30" value="25.472123823617128" />
-      <entry key="H1" value="52.90143261421135" />
-      <entry key="H2" value="91.38489852669042" />
-      <entry key="H4" value="128.6477673916482" />
-      <entry key="D1" value="178.80042024457398" />
-      <entry key="W1" value="190.03436976761338" />
+      <entry key="MS100" value="3.8039945960488866E-118" />
+      <entry key="MS500" value="3.28131541124475E-24" />
+      <entry key="S2" value="1.3458984366113491E-6" />
+      <entry key="S5" value="0.004498643719919806" />
+      <entry key="S10" value="0.0708658658150673" />
+      <entry key="S30" value="0.5656869261539869" />
+      <entry key="S60" value="1.1038089696160083" />
+      <entry key="M2" value="1.949273404187947" />
+      <entry key="M5" value="4.925990959940644" />
+      <entry key="M10" value="9.576326020782085" />
+      <entry key="M15" value="13.261521967783729" />
+      <entry key="M30" value="23.452843431614856" />
+      <entry key="H1" value="46.48924255106052" />
+      <entry key="H2" value="87.25700051217666" />
+      <entry key="H4" value="133.8939172899231" />
+      <entry key="D1" value="204.9765870119058" />
+      <entry key="W1" value="221.98671909729313" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="7.359870745146038E-5" />
-      <entry key="MS500" value="0.1681358079294233" />
-      <entry key="S2" value="1.2857904753337956" />
-      <entry key="S5" value="2.6353891947571153" />
-      <entry key="S10" value="3.7136515805716868" />
-      <entry key="S30" value="5.3051397567182415" />
-      <entry key="S60" value="6.672046775348144" />
-      <entry key="M2" value="9.112078440904389" />
-      <entry key="M5" value="18.504936690951638" />
-      <entry key="M10" value="37.890684179768506" />
-      <entry key="M15" value="58.27752671460816" />
-      <entry key="M30" value="116.85641615502824" />
-      <entry key="H1" value="223.88576172650724" />
-      <entry key="H2" value="396.6454570355554" />
-      <entry key="H4" value="595.8309416790776" />
-      <entry key="D1" value="904.465993825829" />
-      <entry key="W1" value="978.8177471453313" />
+      <entry key="MS100" value="2.667382570886527E-8" />
+      <entry key="MS500" value="0.030564483549087182" />
+      <entry key="S2" value="0.42045216556708165" />
+      <entry key="S5" value="0.847162237131279" />
+      <entry key="S10" value="1.5153406211951883" />
+      <entry key="S30" value="3.6468993818215356" />
+      <entry key="S60" value="5.394064208993561" />
+      <entry key="M2" value="8.129882032124312" />
+      <entry key="M5" value="19.08065626700143" />
+      <entry key="M10" value="38.11872141967955" />
+      <entry key="M15" value="55.62169202026916" />
+      <entry key="M30" value="108.52271582444757" />
+      <entry key="H1" value="216.38721884581335" />
+      <entry key="H2" value="405.46395148558867" />
+      <entry key="H4" value="644.3967991095543" />
+      <entry key="D1" value="1052.9048324157575" />
+      <entry key="W1" value="1157.2766886629336" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -133,8 +132,8 @@
     "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/e3953/Documents/GitHub/JAVA_EMVs1/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/16_A_Hobby_class-exersice/src/Main.java",
-    "settings.editor.selected.configurable": "preferences.keymap"
+    "onboarding.tips.debug.path": "C:/Users/e3953/Documents/GitHub/JAVA_EMVs1/labyrinthGame/src/Main.java",
+    "settings.editor.selected.configurable": "editor.preferences.completion.inline"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -173,6 +172,17 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/17_A_accesmodifier/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
