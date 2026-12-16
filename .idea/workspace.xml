@@ -5,10 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bd0e3f83-b417-460e-a0d5-8ed4f086e517" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/15_A_TemperatureSimple/untitled/src/newPackage/temperaturAccesModifier.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/17_A_accesmodifier/17_A_accesmodifier.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/JAVA/EMVs1 - Java Grundlagen - 26-27 - übungen/17_A_accesmodifier/src/acces.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
